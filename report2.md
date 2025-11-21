@@ -14,6 +14,10 @@ Pranav Khatri
 
 Akhilesh Puranam
 
+- Added the CI file
+- Reformatted some files to match Black
+- Issues with test_player.py and test_pacman.py, resolved so only one exists
+
 Kamran Mair
 
 Rahul Anantuni
